@@ -15,11 +15,11 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
 
 <table>
   <tr>
-    <td align="center" valign="top" width="20%"><a href="https://www.virginia.edu/"><img src="assets/logo-uva.png" width="100%" alt="University of Virginia logo"></a><br><b>University of Virginia</b><br><sub>PhD in EE<br>2022 to present</sub></td>
-    <td align="center" valign="top" width="20%"><a href="https://sasco.virginia.edu/"><img src="assets/logo-sasco.png" width="100%" alt="SASCO Center, UVA logo"></a><br><b>SASCO Center, UVA</b><br><sub>PhD project on mitotic chromosomes</sub></td>
-    <td align="center" valign="top" width="20%"><a href="https://www.gene.com/"><img src="assets/logo-genentech.png" width="100%" alt="Genentech logo"></a><br><b>Genentech</b><br><sub>Research intern, Summer 2026<br>Digital Pathology and Spatial Proteomics group</sub></td>
-    <td align="center" valign="top" width="20%"><a href="https://www.cuet.ac.bd/"><img src="assets/logo-cuet.png" width="100%" alt="CUET logo"></a><br><b>CUET</b><br><sub>Assistant Professor<br>Oct 2019 to Aug 2022<br>Lecturer<br>Apr 2016 to Oct 2019<br>MSc in EEE, 2021</sub></td>
-    <td align="center" valign="top" width="20%"><a href="https://www.buet.ac.bd/"><img src="assets/logo-buet.png" width="100%" alt="BUET logo"></a><br><b>BUET</b><br><sub>BSc in EEE, 2015</sub></td>
+    <td align="center" valign="top" width="19%"><a href="https://www.virginia.edu/"><img src="assets/logo-uva.png" width="100" alt="University of Virginia logo"></a><br><b>University of Virginia</b><br><sub><b>PhD in EE</b><br>2022 to present</sub></td>
+    <td align="center" valign="top" width="19%"><a href="https://sasco.virginia.edu/"><img src="assets/logo-sasco.png" width="100" alt="SASCO Center, UVA logo"></a><br><b>SASCO Center, UVA</b><br><sub>PhD project on mitotic chromosomes</sub></td>
+    <td align="center" valign="top" width="22%"><a href="https://www.gene.com/"><img src="assets/logo-genentech.png" width="100" alt="Genentech logo"></a><br><b>Genentech</b><br><sub><b>Research intern</b><br>Summer 2026<br>Digital Pathology and Spatial Proteomics group</sub></td>
+    <td align="center" valign="top" width="24%"><a href="https://www.cuet.ac.bd/"><img src="assets/logo-cuet.png" width="100" alt="CUET logo"></a><br><b>CUET</b><br><sub><b>Assistant Professor</b><br>Oct 2019 to Aug 2022<br><b>Lecturer</b><br>Apr 2016 to Oct 2019<br><b>MSc in EEE</b>, 2021</sub></td>
+    <td align="center" valign="top" width="16%"><a href="https://www.buet.ac.bd/"><img src="assets/logo-buet.png" width="100" alt="BUET logo"></a><br><b>BUET</b><br><sub><b>BSc in EEE</b><br>2015</sub></td>
   </tr>
 </table>
 
