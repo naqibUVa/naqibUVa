@@ -1,4 +1,4 @@
-<img src="assets/banner-white.png" width="100%" alt="Four panels: a histopathology image with outlined cells, a flow cytometry scatter plot, optimal transport turning a round cloud of points into a chromosome, and a PPG heart signal">
+<img src="assets/banner-data.svg" width="100%" alt="Four data types. Flow cytometry: an animation of blood cells passing a laser, glowing, and appearing as dots on a scatter plot. Multiplexed imaging: chromosomes stained for DAPI, Aurora B and ACA. Signal processing: moving PPG and EEG signals from a smartwatch and an EEG headset. Whole-slide imaging: a stained tissue section.">
 
 I build optimal transport and machine learning methods for biological data: flow cytometry, digital pathology, and multiplexed images of chromosomes. I also write the software that makes them usable.
 
@@ -80,9 +80,7 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
 
 <img src="assets/methods.png" width="100%" alt="Four methods. Optimal transport: points moved from one cloud to another. Machine learning: two groups separated by a curved boundary. Image analysis: a tissue image before and after cells are outlined. Signal processing: a noisy heart signal and its clean version.">
 
-### Data types
-
-<img src="assets/data-grid.svg" width="100%" alt="Four data types. Flow cytometry: an animation of blood cells passing a laser, glowing, and appearing as dots on a scatter plot. Multiplexed imaging: chromosomes stained for DAPI, Aurora B and ACA. Signal processing: moving PPG and EEG signals from a smartwatch and an EEG headset. Whole-slide imaging: a stained tissue section.">
+**Data types:** Flow cytometry, multiplexed imaging (4i, cyclic immunofluorescence), whole-slide imaging, PPG and EEG signals
 
 ## Selected papers
 
