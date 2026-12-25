@@ -14,7 +14,7 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
 ## Where I have studied and worked
 
 <p align="center">
-  <a href="https://www.virginia.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-uva-dark.svg"><img src="assets/place-uva-light.svg" width="19%" alt="University of Virginia: PhD in EE, 2022 to present"></picture></a>
+  <a href="https://www.virginia.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-uva-rotunda-dark.svg"><img src="assets/place-uva-rotunda-light.svg" width="19%" alt="University of Virginia: PhD in EE, 2022 to present"></picture></a>
   <a href="https://sasco.virginia.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-sasco-dark.svg"><img src="assets/place-sasco-light.svg" width="19%" alt="SASCO Center, UVA: PhD project on mitotic chromosomes"></picture></a>
   <a href="https://www.gene.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-genentech-dark.svg"><img src="assets/place-genentech-light.svg" width="19%" alt="Genentech: Research intern, Summer 2026, Digital Pathology and Spatial Proteomics group"></picture></a>
   <a href="https://www.cuet.ac.bd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-cuet-dark.svg"><img src="assets/place-cuet-light.svg" width="19%" alt="CUET: Assistant Professor, Oct 2019 to Aug 2022; Lecturer, Apr 2016 to Oct 2019; MSc in EEE, 2021"></picture></a>
@@ -50,11 +50,17 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
   <img src="assets/skills-light.svg" width="100%" alt="Turning globe of tools grouped by interest. Machine learning and programming: Python, PyTorch, MATLAB, C++, VS Code, Bash scripting. Microscopy and pathology images: QuPath, ImageJ. Large-scale computing: HPC with Slurm, Linux, Docker, Google Cloud, Git. Big data handling: Zarr, Dask. AI assistants and coding agents: Claude, ChatGPT, Gemini, Copilot, Google Antigravity. Digital electronics and chip design: FPGA, Verilog, Vivado, Cadence, Proteus, Digital. Web apps and writing: JavaScript, TypeScript, React, LaTeX.">
 </picture>
 
+### Data types
+
+- **Microscopy and pathology:** whole-slide imaging (H&E), multiplexed imaging (4i, cyclic immunofluorescence)
+- **Single cells and shapes:** flow cytometry, 2D and 3D point clouds
+- **Medical imaging:** 3D MRI, retinal fundus images
+- **Body and brain signals:** PPG, EEG, fNIRS, EOG (eye movement), wearable motion sensors
+- **Clinical records:** ICU patient data
+
 ### Methods
 
 <img src="assets/methods.png" width="100%" alt="Four methods. Optimal transport: points moved from one cloud to another. Machine learning: two groups separated by a curved boundary. Image analysis: a tissue image before and after cells are outlined. Signal processing: a noisy heart signal and its clean version.">
-
-**Data types:** Flow cytometry, multiplexed imaging (4i, cyclic immunofluorescence), whole-slide imaging, PPG and EEG signals
 
 ## Selected papers
 
