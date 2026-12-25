@@ -4,7 +4,12 @@ I build optimal transport and machine learning methods for biological data: flow
 
 I am a PhD student in Electrical and Computer Engineering at the University of Virginia, advised by Gustavo Rohde, and expect to finish in Spring 2027. In summer 2026 I was a research intern at Genentech, working on autofluorescence correction for spatial proteomics. Before the PhD I taught signal processing and electronics at CUET, Bangladesh.
 
-**[Portfolio](https://naqibuva.github.io/academic-portfolio/)** · **[CV](https://naqibuva.github.io/academic-portfolio/cv.pdf)** · **[Google Scholar](https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en)** · **[LinkedIn](https://www.linkedin.com/in/naqib-sad-pathan-4b0871286/)**
+<p>
+  <a href="https://naqibuva.github.io/academic-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
+  <a href="https://naqibuva.github.io/academic-portfolio/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-dark.svg"><img src="assets/link-cv-light.svg" height="40" alt="CV"></picture></a>
+  <a href="https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-scholar-dark.svg"><img src="assets/link-scholar-light.svg" height="40" alt="Google Scholar"></picture></a>
+  <a href="https://www.linkedin.com/in/naqib-sad-pathan-4b0871286/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
+</p>
 
 ## Where I have studied and worked
 
