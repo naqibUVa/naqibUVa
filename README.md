@@ -6,6 +6,18 @@ I am a PhD student in Electrical and Computer Engineering at the University of V
 
 **[Portfolio](https://naqibuva.github.io/academic-portfolio/)** · **[CV](https://naqibuva.github.io/academic-portfolio/cv.pdf)** · **[Google Scholar](https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en)** · **[LinkedIn](https://www.linkedin.com/in/naqib-sad-pathan-4b0871286/)**
 
+## Where I have studied and worked
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%"><a href="https://www.virginia.edu/"><img src="assets/logo-uva.png" width="100%" alt="University of Virginia logo"></a><br><b>University of Virginia</b><br><sub>PhD student<br>2022 to present</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://sasco.virginia.edu/"><img src="assets/logo-sasco.png" width="100%" alt="SASCO Center, UVA logo"></a><br><b>SASCO Center, UVA</b><br><sub>PhD project on mitotic chromosomes</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://www.gene.com/"><img src="assets/logo-genentech.png" width="100%" alt="Genentech logo"></a><br><b>Genentech</b><br><sub>Research intern<br>Summer 2026</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://www.cuet.ac.bd/"><img src="assets/logo-cuet.png" width="100%" alt="CUET logo"></a><br><b>CUET</b><br><sub>MSc, 2021<br>Faculty from 2016, now on study leave</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://www.buet.ac.bd/"><img src="assets/logo-buet.png" width="100%" alt="BUET logo"></a><br><b>BUET</b><br><sub>BSc, 2015</sub></td>
+  </tr>
+</table>
+
 ## Research software
 
 | Project | What it does | Built with |
@@ -27,15 +39,19 @@ I am a PhD student in Electrical and Computer Engineering at the University of V
 
 ## Skills
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" width="100%" alt="Turning globe of tools grouped by interest. Machine learning and mathematics: Python, PyTorch, MATLAB, C++, R. Microscopy and pathology images: QuPath, ImageJ, Java. Large-scale computing: HPC with Slurm, Linux, Docker, Google Cloud, Git. AI assistants and coding agents: Claude, ChatGPT, Gemini, Copilot, Google Antigravity. Digital electronics: FPGA, Vivado, Proteus, Digital. Web apps and writing: JavaScript, TypeScript, React, LaTeX.">
+</picture>
+
 - **Methods:** Optimal transport, machine learning, image analysis, signal processing
 - **Data:** Flow cytometry, whole-slide pathology, multiplexed imaging (4i, cyclic immunofluorescence), wearable sensors
-- **Languages:** Python, MATLAB, Java, JavaScript and TypeScript, R, C/C++
-- **Tools:** PyTorch, QuPath, Slurm clusters, Docker, Git, LaTeX
 
 ## Selected papers
 
 - **FlowLOT: Linearized Optimal Transport for Flow Cytometry Analysis.** Pathan et al., arXiv, 2026. [arXiv](https://arxiv.org/abs/2609.17906)
 - **Linear Optimal Transport Subspaces for Point Set Classification.** Shifat-E-Rabbi, Pathan, et al., *Journal of Mathematical Imaging and Vision*, 2025. [DOI](https://doi.org/10.1007/s10851-025-01261-x)
 - **Quantifying Nuclear Structures of Digital Pathology Images Across Cancers Using Transport-Based Morphometry.** Shifat-E-Rabbi, Ironside, Pathan, et al., *Cytometry Part A*, 2025. [DOI](https://doi.org/10.1002/cyto.a.24917)
+- **Multistage Adaptive Noise Cancellation Scheme for Heart Rate Estimation From PPG Signal Utilizing Mode Based Decomposition of Acceleration Data.** Talukdar, Pathan, et al., *IEEE Access*, 2022. [DOI](https://doi.org/10.1109/ACCESS.2022.3168742)
 
 [All publications](https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en)
