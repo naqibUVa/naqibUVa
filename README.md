@@ -11,6 +11,7 @@ I am a PhD student in Electrical and Computer Engineering at the University of V
 | Project | What it does | Built with |
 |:--|:--|:--|
 | **[FlowLOT](https://github.com/naqibUVa/FlowLOT_v1)** | Turns each patient's flow cytometry sample into one fixed-length vector, for classifying leukemia and estimating residual disease. [Paper](https://arxiv.org/abs/2609.17906) | Python, HDF5, Slurm |
+| **[Pathology foundation models](https://github.com/naqibUVa/Foundation-Models-for-Cell-and-Tissue-Analysis-in-H-E-and-Multiplex-Whole-Slide-Images-and-TMA-Cores)** | Compares five ways to find and classify cells in H&E slides, including the HistoPLUS and Phikon-v2 foundation models. | Python, PyTorch, Slurm |
 | **[PyTransKit](https://github.com/rohdelab/PyTransKit)** | The Rohde Lab's library of transport transforms for signals and images. I contributed the linear optimal transport module. | Python |
 | **[QuPath Channel Tools](https://github.com/naqibUVa/Qupath-Extension-for-multiplex-imaging)** | Adds a live channel legend and synchronized side-by-side channel views to QuPath, for multiplexed images. | Java, Gradle |
 | **[DERMANC](https://github.com/naqibUVa/DERMANC-Decomposed-Reference-Multistage-Adaptive-Noise-Cancellation)** | Estimates heart rate from a wrist sensor during exercise, with an average error of 0.93 BPM on 12 recordings. [Paper](https://doi.org/10.1109/ACCESS.2022.3168742) | Python, MATLAB |
