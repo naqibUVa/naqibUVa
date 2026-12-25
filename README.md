@@ -73,14 +73,18 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" width="100%" alt="Turning globe of tools grouped by interest. Machine learning and programming: Python, PyTorch, MATLAB, C++, VS Code. Microscopy and pathology images: QuPath, ImageJ. Large-scale computing: HPC with Slurm, Linux, Docker, Google Cloud, Git. AI assistants and coding agents: Claude, ChatGPT, Gemini, Copilot, Google Antigravity. Digital electronics and chip design: FPGA, Verilog, Vivado, Cadence, Proteus, Digital. Web apps and writing: JavaScript, TypeScript, React, LaTeX.">
+  <img src="assets/skills-light.svg" width="100%" alt="Turning globe of tools grouped by interest. Machine learning and programming: Python, PyTorch, MATLAB, C++, VS Code, Bash scripting. Microscopy and pathology images: QuPath, ImageJ. Large-scale computing: HPC with Slurm, Linux, Docker, Google Cloud, Git. AI assistants and coding agents: Claude, ChatGPT, Gemini, Copilot, Google Antigravity. Digital electronics and chip design: FPGA, Verilog, Vivado, Cadence, Proteus, Digital. Web apps and writing: JavaScript, TypeScript, React, LaTeX.">
 </picture>
 
 ### Methods
 
 <img src="assets/methods.png" width="100%" alt="Four methods. Optimal transport: points moved from one cloud to another. Machine learning: two groups separated by a curved boundary. Image analysis: a tissue image before and after cells are outlined. Signal processing: a noisy heart signal and its clean version.">
 
-**Data I work with:** Flow cytometry, whole-slide pathology, multiplexed imaging (4i, cyclic immunofluorescence), wearable sensors
+### Data I work with
+
+<img src="assets/data.png" width="100%" alt="Four kinds of data. Flow cytometry: cells pass a laser beam and a light detector. Multiplexed imaging, by 4i and cyclic immunofluorescence: chromosomes stained for DAPI, Aurora B and ACA. Whole-slide pathology: a stained tissue section. PPG and EEG sensors: a smartwatch and an EEG headset with their signals.">
+
+<sub>Multiplexed imaging includes 4i and cyclic immunofluorescence.</sub>
 
 ## Selected papers
 
