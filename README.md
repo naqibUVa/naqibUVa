@@ -1,10 +1,10 @@
-<img src="assets/header.svg" width="100%" alt="Optimal transport moving a round cloud of points, step by step, into the shape of a metaphase chromosome">
+<img src="assets/banner.png" width="100%" alt="Four panels: a histopathology image with outlined cells, a flow cytometry scatter plot, optimal transport turning a round cloud of points into a chromosome, and a PPG heart signal">
 
 I build optimal transport and machine learning methods for biological data: flow cytometry, digital pathology, and multiplexed images of chromosomes. I also write the software that makes them usable.
 
 I am a PhD student in Electrical and Computer Engineering at the University of Virginia, advised by Gustavo Rohde, and expect to finish in Spring 2027. In summer 2026 I was a research intern at Genentech, working on autofluorescence correction for spatial proteomics. Before the PhD I taught signal processing and electronics at CUET, Bangladesh.
 
-**[Portfolio](https://naqibuva.github.io/academic-portfolio/)** · **[CV](https://naqibuva.github.io/academic-portfolio/cv.pdf)** · **[Google Scholar](https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en)** · **[LinkedIn](https://www.linkedin.com/in/naqib-sad-pathan)** · **[Email](mailto:qpb3vt@virginia.edu)**
+**[Portfolio](https://naqibuva.github.io/academic-portfolio/)** · **[CV](https://naqibuva.github.io/academic-portfolio/cv.pdf)** · **[Google Scholar](https://scholar.google.com/citations?user=NUPZdZoAAAAJ&hl=en)** · **[LinkedIn](https://www.linkedin.com/in/naqib-sad-pathan-4b0871286/)**
 
 ## Research software
 
