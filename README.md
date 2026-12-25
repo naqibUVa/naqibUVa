@@ -1,4 +1,4 @@
-<img src="assets/banner-data.svg" width="100%" alt="Four data types. Flow cytometry: an animation of blood cells passing a laser, glowing, and appearing as dots on a scatter plot. Multiplexed imaging: chromosomes stained for DAPI, Aurora B and ACA. Signal processing: moving PPG and EEG signals from a smartwatch and an EEG headset. Whole-slide imaging: a stained tissue section.">
+<img src="assets/banner-top.svg" width="100%" alt="Four data types. Flow cytometry: an animation of blood cells passing a laser, glowing, and appearing as dots on a scatter plot. Multiplexed imaging: chromosomes stained for DAPI, Aurora B and ACA. Signal processing: moving PPG and EEG signals from a smartwatch and an EEG headset. Whole-slide imaging: a stained tissue section.">
 
 I build optimal transport and machine learning methods for biological data: flow cytometry, digital pathology, and multiplexed images of chromosomes. I also write the software that makes them usable.
 
@@ -13,61 +13,35 @@ I am a PhD candidate in Electrical and Computer Engineering at the University of
 
 ## Where I have studied and worked
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="19%"><a href="https://www.virginia.edu/"><img src="assets/logo-uva.png" width="100" alt="University of Virginia logo"></a><br><b>University of Virginia</b><br><sub><b>PhD in EE</b><br>2022 to present</sub></td>
-    <td align="center" valign="top" width="19%"><a href="https://sasco.virginia.edu/"><img src="assets/logo-sasco.png" width="100" alt="SASCO Center, UVA logo"></a><br><b>SASCO Center, UVA</b><br><sub>PhD project on mitotic chromosomes</sub></td>
-    <td align="center" valign="top" width="22%"><a href="https://www.gene.com/"><img src="assets/logo-genentech.png" width="100" alt="Genentech logo"></a><br><b>Genentech</b><br><sub><b>Research intern</b><br>Summer 2026<br>Digital Pathology and Spatial Proteomics group</sub></td>
-    <td align="center" valign="top" width="24%"><a href="https://www.cuet.ac.bd/"><img src="assets/logo-cuet.png" width="100" alt="CUET logo"></a><br><b>CUET</b><br><sub><b>Assistant Professor</b><br>Oct 2019 to Aug 2022<br><b>Lecturer</b><br>Apr 2016 to Oct 2019<br><b>MSc in EEE</b>, 2021</sub></td>
-    <td align="center" valign="top" width="16%"><a href="https://www.buet.ac.bd/"><img src="assets/logo-buet.png" width="100" alt="BUET logo"></a><br><b>BUET</b><br><sub><b>BSc in EEE</b><br>2015</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.virginia.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-uva-dark.svg"><img src="assets/place-uva-light.svg" width="19%" alt="University of Virginia: PhD in EE, 2022 to present"></picture></a>
+  <a href="https://sasco.virginia.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-sasco-dark.svg"><img src="assets/place-sasco-light.svg" width="19%" alt="SASCO Center, UVA: PhD project on mitotic chromosomes"></picture></a>
+  <a href="https://www.gene.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-genentech-dark.svg"><img src="assets/place-genentech-light.svg" width="19%" alt="Genentech: Research intern, Summer 2026, Digital Pathology and Spatial Proteomics group"></picture></a>
+  <a href="https://www.cuet.ac.bd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-cuet-dark.svg"><img src="assets/place-cuet-light.svg" width="19%" alt="CUET: Assistant Professor, Oct 2019 to Aug 2022; Lecturer, Apr 2016 to Oct 2019; MSc in EEE, 2021"></picture></a>
+  <a href="https://www.buet.ac.bd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/place-buet-dark.svg"><img src="assets/place-buet-light.svg" width="19%" alt="BUET: BSc in EEE, 2015"></picture></a>
+</p>
 
 ## Research projects
 
-<table>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/FlowLOT_v1"><img src="assets/icon-flowlot.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/FlowLOT_v1">FlowLOT</a></b><br>Turns each patient's flow cytometry sample into one fixed-length vector, for classifying leukemia and estimating residual disease. <a href="https://arxiv.org/abs/2609.17906">Paper</a><br><sub><b>Built with:</b> Python, HDF5, Slurm</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/4iMC-website"><img src="assets/icon-4imc.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/4iMC-website">4iMC</a></b><br>Images many proteins on the same mitotic chromosomes, to study how chromosome shape affects where proteins sit. <a href="https://naqibuva.github.io/4iMC-website/">Project website</a><br><sub><b>Built with:</b> Next.js, TypeScript (website)</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/rohdelab/PyTransKit"><img src="assets/icon-pytranskit.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/rohdelab/PyTransKit">PyTransKit</a></b><br>The Rohde Lab's library of transport transforms for signals and images. I contributed the linear optimal transport module.<br><sub><b>Built with:</b> Python</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/Qupath-Extension-for-multiplex-imaging"><img src="assets/icon-qupath.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/Qupath-Extension-for-multiplex-imaging">QuPath Channel Tools</a></b><br>Adds a live channel legend and synchronized side-by-side channel views to QuPath, for multiplexed images.<br><sub><b>Built with:</b> Java, Gradle</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/DERMANC-Decomposed-Reference-Multistage-Adaptive-Noise-Cancellation"><img src="assets/icon-dermanc.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/DERMANC-Decomposed-Reference-Multistage-Adaptive-Noise-Cancellation">DERMANC</a></b><br>Estimates heart rate from a wrist sensor during exercise, with an average error of 0.93 BPM on 12 recordings. <a href="https://doi.org/10.1109/ACCESS.2022.3168742">Paper</a><br><sub><b>Built with:</b> Python, MATLAB</sub></td>
-  </tr>
-</table>
+<p><a href="https://github.com/naqibUVa/FlowLOT_v1"><img src="assets/icon-flowlot.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/FlowLOT_v1">FlowLOT</a></b><br>Turns each patient's flow cytometry sample into one fixed-length vector, for classifying leukemia and estimating residual disease. <a href="https://arxiv.org/abs/2609.17906">Paper</a><br><sub><b>Built with:</b> Python, HDF5, Slurm</sub></p>
+
+<p><a href="https://github.com/naqibUVa/4iMC-website"><img src="assets/icon-4imc.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/4iMC-website">4iMC</a></b><br>Images many proteins on the same mitotic chromosomes, to study how chromosome shape affects where proteins sit. <a href="https://naqibuva.github.io/4iMC-website/">Project website</a><br><sub><b>Built with:</b> Next.js, TypeScript (website)</sub></p>
+
+<p><a href="https://github.com/rohdelab/PyTransKit"><img src="assets/icon-pytranskit.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/rohdelab/PyTransKit">PyTransKit</a></b><br>The Rohde Lab's library of transport transforms for signals and images. I contributed the linear optimal transport module.<br><sub><b>Built with:</b> Python</sub></p>
+
+<p><a href="https://github.com/naqibUVa/Qupath-Extension-for-multiplex-imaging"><img src="assets/icon-qupath.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/Qupath-Extension-for-multiplex-imaging">QuPath Channel Tools</a></b><br>Adds a live channel legend and synchronized side-by-side channel views to QuPath, for multiplexed images.<br><sub><b>Built with:</b> Java, Gradle</sub></p>
+
+<p><a href="https://github.com/naqibUVa/DERMANC-Decomposed-Reference-Multistage-Adaptive-Noise-Cancellation"><img src="assets/icon-dermanc.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/DERMANC-Decomposed-Reference-Multistage-Adaptive-Noise-Cancellation">DERMANC</a></b><br>Estimates heart rate from a wrist sensor during exercise, with an average error of 0.93 BPM on 12 recordings. <a href="https://doi.org/10.1109/ACCESS.2022.3168742">Paper</a><br><sub><b>Built with:</b> Python, MATLAB</sub></p>
 
 ## Teaching and web tools
 
-<table>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/8-bit-Simple-As-Possible-Computer-Simulated-with-Digital"><img src="assets/icon-8bit.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/8-bit-Simple-As-Possible-Computer-Simulated-with-Digital">8-bit computer</a></b><br>A complete computer that students can watch run one step at a time, with lesson sheets, an assembler and a manual.<br><sub><b>Built with:</b> Digital, Python, LaTeX</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/Foundation-Models-for-Cell-and-Tissue-Analysis-in-H-E-and-Multiplex-Whole-Slide-Images-and-TMA-Cores"><img src="assets/icon-histology.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/Foundation-Models-for-Cell-and-Tissue-Analysis-in-H-E-and-Multiplex-Whole-Slide-Images-and-TMA-Cores">Foundation models for histopathology</a></b><br>Compares five ways to find and classify cells in H&amp;E slides, including the HistoPLUS and Phikon-v2 foundation models. Includes a step-by-step tutorial.<br><sub><b>Built with:</b> Python, PyTorch, Slurm</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/poster-design"><img src="assets/icon-poster.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/poster-design">Poster Studio</a></b><br>Designs large conference posters in the browser and exports them to PDF. <a href="https://naqibuva.github.io/poster-design/">Open it</a><br><sub><b>Built with:</b> JavaScript</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><a href="https://github.com/naqibUVa/resume-design"><img src="assets/icon-cv.png" width="72" alt=""></a></td>
-    <td width="900"><b><a href="https://github.com/naqibUVa/resume-design">CV Builder</a></b><br>Keeps one set of career data and prints different CVs from it. <a href="https://naqibuva.github.io/resume-design/">Open it</a><br><sub><b>Built with:</b> React, Vite, Tailwind</sub></td>
-  </tr>
-</table>
+<p><a href="https://github.com/naqibUVa/8-bit-Simple-As-Possible-Computer-Simulated-with-Digital"><img src="assets/icon-8bit.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/8-bit-Simple-As-Possible-Computer-Simulated-with-Digital">8-bit computer</a></b><br>A complete computer that students can watch run one step at a time, with lesson sheets, an assembler and a manual.<br><sub><b>Built with:</b> Digital, Python, LaTeX</sub></p>
+
+<p><a href="https://github.com/naqibUVa/Foundation-Models-for-Cell-and-Tissue-Analysis-in-H-E-and-Multiplex-Whole-Slide-Images-and-TMA-Cores"><img src="assets/icon-histology.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/Foundation-Models-for-Cell-and-Tissue-Analysis-in-H-E-and-Multiplex-Whole-Slide-Images-and-TMA-Cores">Foundation models for histopathology</a></b><br>Compares five ways to find and classify cells in H&amp;E slides, including HistoPLUS and Phikon-v2, with a step-by-step tutorial.<br><sub><b>Built with:</b> Python, PyTorch, Slurm</sub></p>
+
+<p><a href="https://github.com/naqibUVa/poster-design"><img src="assets/icon-poster.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/poster-design">Poster Studio</a></b><br>Designs large conference posters in the browser and exports them to PDF. <a href="https://naqibuva.github.io/poster-design/">Open it</a><br><sub><b>Built with:</b> JavaScript</sub></p>
+
+<p><a href="https://github.com/naqibUVa/resume-design"><img src="assets/icon-cv.png" width="72" align="left" vspace="6" alt=""></a><b><a href="https://github.com/naqibUVa/resume-design">CV Builder</a></b><br>Keeps one set of career data and prints different CVs from it. <a href="https://naqibuva.github.io/resume-design/">Open it</a><br><sub><b>Built with:</b> React, Vite, Tailwind</sub></p>
 
 ## Skills
 
